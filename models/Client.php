@@ -57,7 +57,10 @@ class Client extends \GuzzleHttp\Client
                 $requestOptions['form_params'] = $options;
             }
 
-            $response = parent::request($method, $uri, $requestOptions);
+            // Guzzle 8 / guzzlehttp/psr7 3 (bundled from REDCap 17.5.x) sends the method exactly as given.
+            // Older versions uppercased it. A lowercase "post"/"get" on the wire is rejected with 400 by
+            // the LBRE auth and API servers, so normalise it here for every caller.
+            $response = parent::request(strtoupper($method), $uri, $requestOptions);
             $code = $response->getStatusCode();
 
             if ($code == 200 || $code == 201 || $code == 202) {
