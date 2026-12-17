@@ -1,0 +1,1757 @@
+[
+    {
+        "id": "01-030",
+        "name": "STANFORD LANGUAGE CENTER",
+        "buildingAlias": [
+            "BLDG 30",
+            "BLDG. 30",
+            "BUILDING 30",
+            "BUILDING 30, MAIN QUAD"
+        ],
+        "street": "450 JANE STANFORD WAY, BLDG. 30"
+    },
+    {
+        "id": "01-070",
+        "name": "HUMANITIES - RELIGIOUS STUDIES",
+        "buildingAlias": [
+            "BLDG 70",
+            "BLDG. 70",
+            "BUDDHIST STUDIES",
+            "BUILDING 70",
+            "BUILDING 70, MAIN QUAD",
+            "HO CENTER FOR BUDDHIST STUDIES"
+        ],
+        "street": "450 JANE STANFORD WAY, BLDG. 70"
+    },
+    {
+        "id": "01-160",
+        "name": "WALLENBERG HALL",
+        "buildingAlias": [
+            "BUILDING 160, MAIN QUAD",
+            "CENTER FOR SPATIAL AND TEXTUAL ANALYSIS (CESTA) ",
+            "LEARNING LAB",
+            "WALLENBERG THEATER",
+            "Wallenberg Hall"
+        ],
+        "street": "450 JANE STANFORD WAY, BLDG. 160"
+    },
+    {
+        "id": "01-360",
+        "name": "BUILDING 360 - MAIN QUAD",
+        "buildingAlias": [
+            "BUILDING 360, MAIN QUAD",
+            "CCSRE",
+            "CENTER FOR COMPARATIVE STUDY RACE ETHNICITY"
+        ],
+        "street": "450 JANE STANFORD WAY, BLDG. 360"
+    },
+    {
+        "id": "01-380",
+        "name": "SLOAN MATHEMATICS CTR (MATH CORNER)",
+        "buildingAlias": [
+            "Alfred P. Sloan Mathematics Center",
+            "BUILDING 380"
+        ],
+        "street": "450 JANE STANFORD WAY, BLDG. 380"
+    },
+    {
+        "id": "02-010",
+        "name": "BOOKSTORE",
+        "buildingAlias": [
+            "DISTRICT WORK CENTER - DWC LASUEN",
+            "STANFORD UNIVERSITY BOOKSTORE"
+        ],
+        "street": "519 LASUEN MALL"
+    },
+    {
+        "id": "02-020",
+        "name": "CENTER FOR EDUCATIONAL RSCH (CERAS)",
+        "buildingAlias": null,
+        "street": "520 GALVEZ MALL"
+    },
+    {
+        "id": "02-050",
+        "name": "LAW SCHOOL - CROWN QUADRANGLE",
+        "buildingAlias": [
+            "CROWN QUAD",
+            "INSTITUTE FOR RESEARCH IN THE SOCIAL SCIENCES (IRISS)",
+            "LAW LIBRARY (CROWN)",
+            "Law School",
+            "STANFORD SOCIAL INNOVATION REVIEW (SSIR)",
+            "THE STANFORD CENTER ON PHILANTHROPY AND CIVIL SOCIETY (STANFORD PACS)"
+        ],
+        "street": "559 NATHAN ABBOTT WAY"
+    },
+    {
+        "id": "02-100",
+        "name": "HUMANITIES CENTER",
+        "buildingAlias": [
+            "BOWMAN",
+            "LEVINTHAL HALL",
+            "STANFORD HUMANITIES CENTER"
+        ],
+        "street": "424 SANTA TERESA ST"
+    },
+    {
+        "id": "02-110",
+        "name": "BLACK COMMUNITY CENTER ADDITION",
+        "buildingAlias": [
+            "BCSC"
+        ],
+        "street": "418 SANTA TERESA ST"
+    },
+    {
+        "id": "02-120",
+        "name": "BLACK COMMUNITY SERVICES CENTER",
+        "buildingAlias": null,
+        "street": "418 SANTA TERESA ST"
+    },
+    {
+        "id": "02-125",
+        "name": "REPLACEMENT DISTRICT WORK CENTER",
+        "buildingAlias": null,
+        "street": "551 LOMITA DR"
+    },
+    {
+        "id": "02-140",
+        "name": "KINGSCOTE GARDENS",
+        "buildingAlias": [
+            "CONFIDENTIAL SUPPORT TEAM",
+            "DIVERSITY AND ACCESS OFFICE",
+            "HELP CENTER",
+            "INSTITUTIONAL EQUITY AND ACCESS",
+            "OFFICE OF ACADEMIC SECRETARY",
+            "OFFICE OF SEXUAL ASSAULT AND RELATIONSHIP ABUSE EDUCATION & RESPONSE (SARA)",
+            "OFFICE OF THE OMBUDS",
+            "SEXUAL HARASSMENT POLICY OFFICE (SHPO)",
+            "TITLE IX OFFICE",
+            "WELL-BEING AT STANFORD"
+        ],
+        "street": "419 LAGUNITA DR"
+    },
+    {
+        "id": "02-210",
+        "name": "BRAUN MUSIC CENTER",
+        "buildingAlias": [
+            "ARCHIVE OF RECORDED SOUND",
+            "BALDO CHAMBER HALL",
+            "BRAUN REHEARSAL HALL",
+            "Braun Music Center",
+            "CAMPBELL RECITAL HALL",
+            "MUSIC LIBRARY"
+        ],
+        "street": "541 LASUEN MALL"
+    },
+    {
+        "id": "02-250",
+        "name": "CENTER FOR TURBULENCE RESEARCH",
+        "buildingAlias": [
+            "CTR"
+        ],
+        "street": "481 PANAMA MALL"
+    },
+    {
+        "id": "02-300",
+        "name": "TRESIDDER MEMORIAL UNION",
+        "buildingAlias": [
+            "STUDENT SERVICES CENTER",
+            "STUDENT UNION",
+            "TRESIDDER EXPRESS CONVENIENCE STORE"
+        ],
+        "street": "459 LAGUNITA DR"
+    },
+    {
+        "id": "02-400",
+        "name": "BECHTEL INT'L CENTER",
+        "buildingAlias": [
+            "BECHTEL INTERNATIONAL CENTER",
+            "I CENTER"
+        ],
+        "street": "584 CAPISTRANO WAY"
+    },
+    {
+        "id": "02-500",
+        "name": "TERMAN ENGINEERING LABORATORY",
+        "buildingAlias": [
+            "ARCHAEOLOGY CENTER",
+            "BUILDING 500",
+            "Frederick Emmons Terman Engineering Laboratory",
+            "TERMAN ENGINEERING CENTER"
+        ],
+        "street": "488 ESCONDIDO MALL"
+    },
+    {
+        "id": "02-540",
+        "name": "BLUME EARTHQUAKE ENGINEERING CENTER",
+        "buildingAlias": [
+            "BUILDING 540",
+            "CIVIL ENGINEERING",
+            "JOHN A. BLUME EARTHQUAKE ENGINEERING CENTER",
+            "John A. Blume Earthquake Engineering Center"
+        ],
+        "street": "439 PANAMA MALL"
+    },
+    {
+        "id": "02-560",
+        "name": "CENTER FOR DESIGN RESEARCH",
+        "buildingAlias": [
+            "BUILDING 560",
+            "CENTER FOR DESIGN RESEARCH",
+            "SERVICES"
+        ],
+        "street": "424 PANAMA MALL"
+    },
+    {
+        "id": "02-570",
+        "name": "MECHANICAL ENGR LABS/SHOPS",
+        "buildingAlias": [
+            "BUILDING 570"
+        ],
+        "street": "438 PANAMA MALL"
+    },
+    {
+        "id": "02-580",
+        "name": "OLD UNION",
+        "buildingAlias": [
+            "CENTER FOR INTER-RELIGIOUS COMMUNITY, LEARNING AND EXPERIENCES (CIRCLE)"
+        ],
+        "street": "520 LASUEN MALL"
+    },
+    {
+        "id": "02-590",
+        "name": "BUILDING 590",
+        "buildingAlias": [
+            "EL CENTRO CHICANO y Latino",
+            "MARKAZ RESOURCE CENTER - RM 211",
+            "NITERY"
+        ],
+        "street": "514 LASUEN MALL"
+    },
+    {
+        "id": "02-935",
+        "name": "HAAS CENTER FOR PUB SVC",
+        "buildingAlias": [
+            "HAAS CENTER FOR PUB SVC"
+        ],
+        "street": "562 SALVATIERRA WALK"
+    },
+    {
+        "id": "02-940",
+        "name": "HILLEL - ZIFF CENTER",
+        "buildingAlias": [
+            "565 MAYFIELD",
+            "HILLEL",
+            "LIBBY ZIFF CENTER FOR JEWISH LIFE",
+            "TAUBE",
+            "ZIFF CENTER"
+        ],
+        "street": "565 MAYFIELD AVE"
+    },
+    {
+        "id": "02-950",
+        "name": "HILLEL - ZIFF CENTER-KORET PAVILION",
+        "buildingAlias": [
+            "JEWISH LIFE"
+        ],
+        "street": "564 O'CONNOR LN"
+    },
+    {
+        "id": "03-050",
+        "name": "BARNUM CENTER",
+        "buildingAlias": [
+            "Barnum Center for School and Community Partnerships",
+            "Barnum Hub"
+        ],
+        "street": "505 LASUEN MALL"
+    },
+    {
+        "id": "03-130",
+        "name": "TRAITEL BUILDING",
+        "buildingAlias": [
+            "FAIRWEATHER COURTYARD",
+            "HOOVER CONFERENCE CENTER",
+            "HOOVER INSTITUTION CONFERENCE CENTER AND OFFICE BUILDING",
+            "TOWER, HHMB, LHH"
+        ],
+        "street": "435 LASUEN MALL"
+    },
+    {
+        "id": "03-200",
+        "name": "BING WING",
+        "buildingAlias": [
+            "DAVID RUMSEY MAP CENTER",
+            "GOVERNMENT DOCUMENTS (JONSSON Library of Government Documents)",
+            "MEDIA AND MICROTEXT CENTER",
+            "SILICON VALLEY ARCHIVES",
+            "SPECIAL COLLECTIONS",
+            "The Bing Wing of the Cecil H. Green Library",
+            "UNIVERSITY ARCHIVES"
+        ],
+        "street": "459 LASUEN MALL"
+    },
+    {
+        "id": "03-210",
+        "name": "GREEN LIBRARY - EAST WING",
+        "buildingAlias": [
+            "Cecil H. Green Library",
+            "DAVID RUMSEY MAP CENTER",
+            "GOVERNMENT DOCUMENTS (JONSSON Library of Government Documents)",
+            "MEDIA AND MICROTEXT CENTER",
+            "SILICON VALLEY ARCHIVES",
+            "SPECIAL COLLECTIONS",
+            "UNIVERSITY ARCHIVES"
+        ],
+        "street": "557 ESCONDIDO MALL"
+    },
+    {
+        "id": "04-030",
+        "name": "PACKARD ELECTRICAL ENGINEERING",
+        "buildingAlias": [
+            "David Packard Electrical Engineering Building",
+            "EE",
+            "Stanford Robotics Center"
+        ],
+        "street": "350 JANE STANFORD WAY"
+    },
+    {
+        "id": "04-050",
+        "name": "ALLEN BUILDING",
+        "buildingAlias": [
+            "Paul G. Allen Center for Integrated Systems"
+        ],
+        "street": "420 VIA PALOU MALL"
+    },
+    {
+        "id": "04-055",
+        "name": "ALLEN BUILDING ANNEX",
+        "buildingAlias": [
+            "Paul G. Allen Center for Integrated Systems Annex"
+        ],
+        "street": "330 JANE STANFORD WAY"
+    },
+    {
+        "id": "04-060",
+        "name": "SHRIRAM CENTER",
+        "buildingAlias": [
+            "SHRIRAM CENTER FOR BIOENGINEERING & CHEMICAL ENGINEERING",
+            "Shriram Center for Bioengineering and Chemical Engineering",
+            "Shriram Center for Bioengineering and Chemical Engineering"
+        ],
+        "street": "443 VIA ORTEGA"
+    },
+    {
+        "id": "04-070",
+        "name": "ENVIRONMENT & ENERGY BUILDING(Y2E2)",
+        "buildingAlias": [
+            "CENTER FOR INTEGRATED FACILITY ENGINEERING (CIFE)",
+            "Jerry Yang and Akiko Yamazaki Environment and Energy Building",
+            "PIE",
+            "PRECOURT ENERGY EFFICIENCY CENTER",
+            "PRECOURT INSTITUTE FOR ENERGY",
+            "PRECOURT INSTITUTE FOR ENERGY (PIE)",
+            "WOODS INSTITUTE",
+            "Y2E2",
+            "YANG AND YAMAZAKI",
+            "YANG AND YAMAZAKI EE"
+        ],
+        "street": "473 VIA ORTEGA"
+    },
+    {
+        "id": "04-080",
+        "name": "HUANG ENGINEERING CENTER",
+        "buildingAlias": [
+            "HANA IMMERSIVE VISUALIZATION ENVIRONMENT (THE HIVE)",
+            "JEN-HSUN HUANG ENGINEERING CENTER",
+            "Jen-Hsun Huang Engineering Center",
+            "Jen-Hsun Huang Engineering Center",
+            "NATIONAL CENTER FOR ENGINEERING PATHWAYS TO INNOVATION (EPICENTER)",
+            "PHYSICS LIBRARY",
+            "SEQ2",
+            "SEQII",
+            "SOEC",
+            "STANFORD TECHNOLOGY VENTURES PROGRAM (STVP)",
+            "TECHNICAL COMMUNICATION PROGRAM (TCP)"
+        ],
+        "street": "475 VIA ORTEGA"
+    },
+    {
+        "id": "04-285",
+        "name": "DISTRICT WORK CENTER - SOUTH SERVICE RD",
+        "buildingAlias": [
+            "PANAMA DISTRICT WORK CENTER"
+        ],
+        "street": "471 SOUTH SERVICE RD"
+    },
+    {
+        "id": "04-510",
+        "name": "HEWLETT TEACHING CENTER",
+        "buildingAlias": [
+            "BLOCH LECTURE HALL",
+            "REGIONAL TEACHING CENTER",
+            "William R. Hewlett Teaching Center"
+        ],
+        "street": "370 JANE STANFORD WAY"
+    },
+    {
+        "id": "04-645",
+        "name": "ROBLE FIELD GARAGE",
+        "buildingAlias": [
+            "PS 10"
+        ],
+        "street": "519 VIA ORTEGA"
+    },
+    {
+        "id": "04-720",
+        "name": "THORNTON CENTER",
+        "buildingAlias": [
+            "Charles B. Thornton Center for Engineering and Management"
+        ],
+        "street": "379 SANTA TERESA ST"
+    },
+    {
+        "id": "05-010G",
+        "name": "LAGUNITA, LAKESIDE DINING",
+        "buildingAlias": null,
+        "street": "326 SANTA TERESA ST, DINING"
+    },
+    {
+        "id": "05-200H",
+        "name": "FLORENCE MOORE, DINING",
+        "buildingAlias": null,
+        "street": "436 MAYFIELD AVE, DINING"
+    },
+    {
+        "id": "05-440",
+        "name": "SIGMA PHI EPSILON",
+        "buildingAlias": null,
+        "street": "1047 CAMPUS DR"
+    },
+    {
+        "id": "05-550",
+        "name": "NARNIA (1135 CAMPUS DR)",
+        "buildingAlias": [
+            "DELTA TAU DELTA",
+            "ZETA PSI"
+        ],
+        "street": "1135 CAMPUS DR"
+    },
+    {
+        "id": "05-720",
+        "name": "GOV'S CORNER, ELLIOTT PROGRAM CENT",
+        "buildingAlias": [
+            "ELLIOTT PROGRAM CENTER"
+        ],
+        "street": "589 GOVERNOR'S AVE"
+    },
+    {
+        "id": "05-740",
+        "name": "GOVERNOR'S CORNER, DINING SOCIETIES",
+        "buildingAlias": null,
+        "street": "591 LOS ARBOLES AVE"
+    },
+    {
+        "id": "05-740A",
+        "name": "GOV'S CORNER, MIDDLE EARTH DINING",
+        "buildingAlias": null,
+        "street": "591 LOS ARBOLES AVE, MIDDLE EARTH"
+    },
+    {
+        "id": "05-740B",
+        "name": "GOV'S CORNER, AVANTI DINING SOC.",
+        "buildingAlias": null,
+        "street": "591 LOS ARBOLES AVE, AVANTI"
+    },
+    {
+        "id": "05-740C",
+        "name": "GOV'S CORNER, BOLLARD DINING SOC.",
+        "buildingAlias": null,
+        "street": "591 LOS ARBOLES AVE, BOLLARD"
+    },
+    {
+        "id": "05-740D",
+        "name": "GOV'S CORNER, BEEFEATERS DINING",
+        "buildingAlias": null,
+        "street": "591 LOS ARBOLES AVE, BEEFEATERS"
+    },
+    {
+        "id": "05-750E",
+        "name": "GOV'S CORNER, RICKER DINING CENTER",
+        "buildingAlias": [
+            "DINING AND PERFORMING CENTER"
+        ],
+        "street": "238 SANTA TERESA ST, RICKER DINING"
+    },
+    {
+        "id": "06-010",
+        "name": "ENCINA HALL CENTER",
+        "buildingAlias": [
+            "BECHTEL CONFERENCE CENTER",
+            "ENCINA CENTER",
+            "WELLNESS ROOM"
+        ],
+        "street": "616 JANE STANFORD WAY"
+    },
+    {
+        "id": "06-100K",
+        "name": "BRANNER DINING",
+        "buildingAlias": null,
+        "street": "655 ESCONDIDO RD, DINING"
+    },
+    {
+        "id": "06-250",
+        "name": "ARRILLAGA FAMILY DINING COMMONS",
+        "buildingAlias": null,
+        "street": "489 ARGUELLO WAY"
+    },
+    {
+        "id": "06-251",
+        "name": "ARRILLAGA DINING SERVICE BLDG",
+        "buildingAlias": null,
+        "street": "489 ARGUELLO WAY, SERVICE BLDG"
+    },
+    {
+        "id": "06-310",
+        "name": "MARK TAPER STUDENT CENTER",
+        "buildingAlias": [
+            "CROTHERS"
+        ],
+        "street": "615 ESCONDIDO MALL"
+    },
+    {
+        "id": "06-400",
+        "name": "WILBUR HALL COMPLEX",
+        "buildingAlias": null,
+        "street": "658 ESCONDIDO RD"
+    },
+    {
+        "id": "06-400A",
+        "name": "WILBUR - ARROYO",
+        "buildingAlias": null,
+        "street": "658 ESCONDIDO RD, ARROYO"
+    },
+    {
+        "id": "06-400B",
+        "name": "WILBUR - CEDRO",
+        "buildingAlias": null,
+        "street": "658 ESCONDIDO RD, CEDRO"
+    },
+    {
+        "id": "06-400C",
+        "name": "WILBUR - JUNIPERO",
+        "buildingAlias": [
+            "OKADA"
+        ],
+        "street": "658 ESCONDIDO RD, JUNIPERO"
+    },
+    {
+        "id": "06-400D",
+        "name": "WILBUR - OKADA",
+        "buildingAlias": [
+            "MADERA"
+        ],
+        "street": "658 ESCONDIDO RD, OKADA"
+    },
+    {
+        "id": "06-400E",
+        "name": "WILBUR - OTERO",
+        "buildingAlias": null,
+        "street": "658 ESCONDIDO RD, OTERO"
+    },
+    {
+        "id": "06-400F",
+        "name": "WILBUR - RINCONADA",
+        "buildingAlias": null,
+        "street": "658 ESCONDIDO RD, RINCONADA"
+    },
+    {
+        "id": "06-400G",
+        "name": "WILBUR - SOTO",
+        "buildingAlias": null,
+        "street": "658 ESCONDIDO RD, SOTO"
+    },
+    {
+        "id": "06-400H",
+        "name": "WILBUR - TRANCOS",
+        "buildingAlias": null,
+        "street": "658 ESCONDIDO RD, TRANCOS"
+    },
+    {
+        "id": "06-400J",
+        "name": "WILBUR - ADMINISTRATION",
+        "buildingAlias": null,
+        "street": "658 ESCONDIDO RD, ADMINISTRATION"
+    },
+    {
+        "id": "06-400K",
+        "name": "WILBUR - DINING",
+        "buildingAlias": null,
+        "street": "658 ESCONDIDO RD, DINING"
+    },
+    {
+        "id": "06-400L",
+        "name": "WILBUR, ARROYO RF COTTAGE",
+        "buildingAlias": null,
+        "street": "658 ESCONDIDO RD, ARROYO RF"
+    },
+    {
+        "id": "06-400M",
+        "name": "WILBUR, CEDRO RF COTTAGE",
+        "buildingAlias": null,
+        "street": "658 ESCONDIDO RD, CEDRO RF"
+    },
+    {
+        "id": "06-400N",
+        "name": "WILBUR, JUNIPERO RF COTTAGE",
+        "buildingAlias": null,
+        "street": "658 ESCONDIDO RD, JUNIPERO RF"
+    },
+    {
+        "id": "06-400O",
+        "name": "WILBUR, OKADA RF COTTAGE",
+        "buildingAlias": null,
+        "street": "658 ESCONDIDO RD, OKADA RF"
+    },
+    {
+        "id": "06-400P",
+        "name": "WILBUR, OTERO RF COTTAGE",
+        "buildingAlias": null,
+        "street": "658 ESCONDIDO RD, OTERO RF"
+    },
+    {
+        "id": "06-400Q",
+        "name": "WILBUR, RINCONADA RF COTTAGE",
+        "buildingAlias": null,
+        "street": "658 ESCONDIDO RD, RINCONADA RF"
+    },
+    {
+        "id": "06-400R",
+        "name": "WILBUR, SOTO RF COTTAGE",
+        "buildingAlias": null,
+        "street": "658 ESCONDIDO RD, SOTO RF"
+    },
+    {
+        "id": "06-400S",
+        "name": "WILBUR, TRANCOS RF COTTAGE",
+        "buildingAlias": null,
+        "street": "658 ESCONDIDO RD, TRANCOS RF"
+    },
+    {
+        "id": "06-440",
+        "name": "WILBUR FIELD GARAGE",
+        "buildingAlias": [
+            "PARKING STRUCTURE 6",
+            "PS 6",
+            "S-6"
+        ],
+        "street": "560 WILBUR WAY"
+    },
+    {
+        "id": "06-500K",
+        "name": "STERN - DINING",
+        "buildingAlias": null,
+        "street": "618 ESCONDIDO RD, DINING"
+    },
+    {
+        "id": "06-710",
+        "name": "CASPER, DINING COMMONS",
+        "buildingAlias": [
+            "GERHARD CASPER DINING COMMONS",
+            "KIMBALL DINING"
+        ],
+        "street": "661 ESCONDIDO RD"
+    },
+    {
+        "id": "06-750",
+        "name": "SCHWAB RESIDENTIAL CENTER",
+        "buildingAlias": null,
+        "street": "680 JANE STANFORD WAY"
+    },
+    {
+        "id": "06-750E",
+        "name": "SCHWAB RES CTR - VIDALAKIS DINING",
+        "buildingAlias": null,
+        "street": "680 JANE STANFORD WAY, VIDALAKIS DINING"
+    },
+    {
+        "id": "07-025",
+        "name": "ROTH WAY GARAGE",
+        "buildingAlias": [
+            "PARKING STRUCTURE 1",
+            "PS 1"
+        ],
+        "street": "345 CAMPUS DR"
+    },
+    {
+        "id": "07-045",
+        "name": "DISTRICT WORK CENTER - CAMPUS DR",
+        "buildingAlias": [
+            "ROTH DISTRICT WORK CENTER"
+        ],
+        "street": "359 CAMPUS DR"
+    },
+    {
+        "id": "07-100",
+        "name": "CANTOR ARTS CENTER",
+        "buildingAlias": [
+            "CANTOR ARTS CENTER",
+            "IRIS & B. GERALD CANTOR CENTER FOR VISUAL",
+            "IRIS CANTOR GERALD CANTOR"
+        ],
+        "street": "328 LOMITA DR"
+    },
+    {
+        "id": "07-200",
+        "name": "SCIENCE TEACHING & LEARNING CENTER",
+        "buildingAlias": [
+            "SAPP CENTER",
+            "SAPP CENTER FOR SCIENCE TEACHING AND LEARNING"
+        ],
+        "street": "376 LOMITA DR"
+    },
+    {
+        "id": "07-314",
+        "name": "DIAGNOSIS & TREATMENT CENTER",
+        "buildingAlias": null,
+        "street": "300 PASTEUR DR"
+    },
+    {
+        "id": "07-317",
+        "name": "ADVANCED MEDICINE CENTER",
+        "buildingAlias": [
+            "CANCER CENTER",
+            "STANFORD COMPREHENSIVE CANCER CENTER"
+        ],
+        "street": "875 BLAKE WILBUR DR"
+    },
+    {
+        "id": "07-320",
+        "name": "FALK CARDIOVASCULAR RESEARCH CENTER",
+        "buildingAlias": null,
+        "street": "870 QUARRY RD"
+    },
+    {
+        "id": "07-340",
+        "name": "CLARK CENTER",
+        "buildingAlias": null,
+        "street": "318 CAMPUS DR"
+    },
+    {
+        "id": "07-515",
+        "name": "LI KA SHING CTR FOR LEARNING (LKSC)",
+        "buildingAlias": [
+            "LI KA SHING CENTER FOR LEARNING AND KNOWLEDGE",
+            "LKC",
+            "LKSC"
+        ],
+        "street": "291 CAMPUS DR"
+    },
+    {
+        "id": "07-530",
+        "name": "BECKMAN CENTER FOR MOL & GEN MED",
+        "buildingAlias": [
+            "BECKMAN",
+            "CENTER FOR MOLECULAR",
+            "GENETIC MEDICINE",
+            "MUNZER AUDITORIUM",
+            "WEISSMAN LAB"
+        ],
+        "street": "279 CAMPUS DR"
+    },
+    {
+        "id": "07-550",
+        "name": "HAGEY PEDIATRIC REGENERATIVE MED",
+        "buildingAlias": [
+            "HAGEY LABORATORY HLPRM",
+            "PEDIATRIC REGENERATIVE MEDICINE",
+            "PSRL"
+        ],
+        "street": "257 CAMPUS DR"
+    },
+    {
+        "id": "07-590",
+        "name": "CENTER FOR CLINICAL SCIENCES RESRCH",
+        "buildingAlias": [
+            "CCSR",
+            "HIMC - SERVICE CENTER",
+            "JOHN AND REGINA SCULLY CENTER FOR CLINICAL SCIENCES RESEARCH",
+            "KUOK FOUNDATON LABORATORY",
+            "MALA PICK",
+            "MARY ANN HELLER CONFERENCE ROOM"
+        ],
+        "street": "269 CAMPUS DR"
+    },
+    {
+        "id": "08-025",
+        "name": "ARRILLAGA TENNIS CENTER - TAUBE PAVILION",
+        "buildingAlias": null,
+        "street": "638 CAMPUS DR"
+    },
+    {
+        "id": "08-050",
+        "name": "GSB - KNIGHT MANAGEMENT CENTER",
+        "buildingAlias": [
+            "KNIGHT WAY",
+            "Knight Management Center",
+            "Knight Management Center"
+        ],
+        "street": "655 KNIGHT WAY"
+    },
+    {
+        "id": "08-050A",
+        "name": "BOTHA-CHAN BLDG/FACULTY BLDG EAST",
+        "buildingAlias": [
+            "FACULTY OFFICE BUILDING",
+            "Faculty Office Building",
+            "Faculty Office Building",
+            "KNIGHT MANAGEMENT CENTER - FACULTY BLDG",
+            "TA ASSOCIATES CAFE, BY COUPA"
+        ],
+        "street": "655 KNIGHT WAY"
+    },
+    {
+        "id": "08-050B",
+        "name": "BASS CENTER",
+        "buildingAlias": [
+            "Anne T. & Robert M. Bass Center",
+            "Anne T. Robert M. Bass Center",
+            "BUSINESS LIBRARY",
+            "KNIGHT MANAGEMENT CENTER - BASS CENTER",
+            "REAL-TIME ANALYSIS AND INVESTMENT LAB (RAIL)"
+        ],
+        "street": "645 KNIGHT WAY"
+    },
+    {
+        "id": "08-050C",
+        "name": "ZAMBRANO HALL / CHARLIE MUNGER BLDG",
+        "buildingAlias": [
+            "ARBUCKLE DINING PAVILION",
+            "DINING, AUDITORIUM",
+            "KNIGHT MANAGEMENT CENTER - MUNGER",
+            "Lorenzo H. Zambrano Hall"
+        ],
+        "street": "641 KNIGHT WAY"
+    },
+    {
+        "id": "08-050D",
+        "name": "GUNN BUILDING",
+        "buildingAlias": [
+            "Cynthia Fry and John A. Gunn Building",
+            "KNIGHT MANAGEMENT CENTER - GUNN",
+            "STANFORD MANAGEMENT COMPANY"
+        ],
+        "street": "635 KNIGHT WAY"
+    },
+    {
+        "id": "08-050E",
+        "name": "McCLELLAND BUILDING",
+        "buildingAlias": [
+            "KNIGHT MANAGEMENT CENTER - MCCLELLAND",
+            "W. Carter McClelland Building"
+        ],
+        "street": "643 JANE STANFORD WAY"
+    },
+    {
+        "id": "08-050F",
+        "name": "MBA CLASS OF 1968 BUILDING",
+        "buildingAlias": [
+            "KNIGHT MANAGEMENT CENTER - CLASS OF 1968",
+            "MBA Class of 1968 Building"
+        ],
+        "street": "653 JANE STANFORD WAY"
+    },
+    {
+        "id": "08-050G",
+        "name": "PATTERSON BUILDING",
+        "buildingAlias": [
+            "GRADUATE SCHOOL OF BUSINESS BEHAVIORAL LAB",
+            "KNIGHT MANAGEMENT CENTER - PATTERSON",
+            "SERRA EAST",
+            "WILLIAM J. PATTERSON BUILDING",
+            "William J. Patterson Building"
+        ],
+        "street": "663 JANE STANFORD WAY"
+    },
+    {
+        "id": "08-050P",
+        "name": "KNIGHT MANAGEMENT CENTER GARAGE",
+        "buildingAlias": [
+            "PS 7"
+        ],
+        "street": "655 KNIGHT WAY"
+    },
+    {
+        "id": "08-110",
+        "name": "ARRILLAGA CTR. FOR SPORTS AND REC.",
+        "buildingAlias": [
+            "ACSR",
+            "ARRILLAGA CENTER FOR SPORTS AND RECREATION",
+            "ERICKSON COURTS",
+            "ROCK CLIMBING GYM"
+        ],
+        "street": "341 GALVEZ ST"
+    },
+    {
+        "id": "08-250",
+        "name": "FORD CENTER FOR SPORTS & RECREATION",
+        "buildingAlias": null,
+        "street": "365 GALVEZ ST"
+    },
+    {
+        "id": "08-280",
+        "name": "GUNN BUILDING (SIEPR)",
+        "buildingAlias": [
+            "INSTITUE FOR ECONOMIC POLICY RSRCH",
+            "JOHN A. & CYNTHIA FRY GUNN BUILDING",
+            "SIEPR",
+            "STANFORD KING CENTER ON GLOBAL DEVELOPMENT",
+            "The John A. and Cynthia Fry Gunn Building"
+        ],
+        "street": "366 GALVEZ ST"
+    },
+    {
+        "id": "08-360",
+        "name": "LITTLEFIELD CENTER",
+        "buildingAlias": [
+            "CONTINUING STUDIES",
+            "MASTER OF LIBERAL ARTS (MLA)",
+            "NEWHALL",
+            "SUMMER SESSION",
+            "WATTIS"
+        ],
+        "street": "365 LASUEN ST"
+    },
+    {
+        "id": "08-375",
+        "name": "DISTRICT WORK CENTER - MEMORIAL WAY",
+        "buildingAlias": [
+            "MEMORIAL WAY DISTRICT WORK CENTER"
+        ],
+        "street": "537 MEMORIAL WAY"
+    },
+    {
+        "id": "08-450",
+        "name": "ARRILLAGA ALUMNI CENTER",
+        "buildingAlias": [
+            "FRANCES C. ARRILLAGA ALUMNI CENTER",
+            "Frances C. Arrillaga Alumni Center",
+            "MCCOLL PLAZA"
+        ],
+        "street": "326 GALVEZ ST"
+    },
+    {
+        "id": "09-015",
+        "name": "EMERGENCY OPERATIONS CENTER",
+        "buildingAlias": null,
+        "street": "253 BONAIR SIDING"
+    },
+    {
+        "id": "09-125",
+        "name": "CODIGA RESOURCE RECOVERY CENTER",
+        "buildingAlias": [
+            "CODIGA FAMILY RESOURCE RECOVERY RESEARCH CENTER",
+            "CR2C"
+        ],
+        "street": "692 PAMPAS LN"
+    },
+    {
+        "id": "09-307",
+        "name": "ARRILLAGA FAMILY SPORTS CENTER",
+        "buildingAlias": [
+            "ARRILLAGA SPORTS CENTER",
+            "Daper",
+            "HOME OF THE CHAMPIONS",
+            "KISSICK AUDITORIUM"
+        ],
+        "street": "641 CAMPUS DR"
+    },
+    {
+        "id": "09-310",
+        "name": "AVERY AQUATIC CENTER",
+        "buildingAlias": [
+            "ATHLETICS MUSIC REHEARSAL CENTER",
+            "AVERY STADIUM POOL",
+            "BAKER RECREATION POOL",
+            "BELARDI POOL",
+            "DRYLAND DIVE FACILITY"
+        ],
+        "street": "235 SAM MCDONALD MALL"
+    },
+    {
+        "id": "09-345",
+        "name": "VARSITY TENNIS CENTER (IN CNST)",
+        "buildingAlias": null,
+        "street": "275 SAM MCDONALD MALL"
+    },
+    {
+        "id": "09-390",
+        "name": "STANFORD VISITOR CENTER",
+        "buildingAlias": null,
+        "street": "295 GALVEZ ST"
+    },
+    {
+        "id": "09-400",
+        "name": "STANFORD DINING, HOSPITALITY & AUX.",
+        "buildingAlias": [
+            "AUXILIARY LIBRARY",
+            "COMMISSARY",
+            "HOUSING & DINING SERVICES",
+            "SAL"
+        ],
+        "street": "693 PAMPAS LN"
+    },
+    {
+        "id": "09-945T",
+        "name": "PENINSULA SANITARY SERVICE INC",
+        "buildingAlias": [
+            "PSSI",
+            "RECYCLING CENTER"
+        ],
+        "street": "339 BONAIR SIDING"
+    },
+    {
+        "id": "09-950",
+        "name": "PENINSULA SANITARY SERVICE INC.",
+        "buildingAlias": [
+            "PSSI LOCATION"
+        ],
+        "street": "343 BONAIR SIDING"
+    },
+    {
+        "id": "10-185",
+        "name": "R&DE MAINTENANCE OPERATIONS CENTER",
+        "buildingAlias": null,
+        "street": "795 ESCONDIDO RD"
+    },
+    {
+        "id": "10-545",
+        "name": "ESCONDIDO VILLAGE, EVGR-C",
+        "buildingAlias": [
+            "ESCONDIDO VILLAGE PACKAGE CENTER",
+            "EVGR"
+        ],
+        "street": "726 SERRA ST"
+    },
+    {
+        "id": "10-590",
+        "name": "GRADUATE COMMUNITY CENTER",
+        "buildingAlias": null,
+        "street": "750 ESCONDIDO RD"
+    },
+    {
+        "id": "10-670",
+        "name": "ACORN HOUSE (CHILD CARE CENTER)",
+        "buildingAlias": [
+            "MADERA GROVE CHILDREN'S CENTER"
+        ],
+        "street": "751 OLMSTED RD"
+    },
+    {
+        "id": "10-680",
+        "name": "MULBERRY HOUSE (CHILD CARE CENTER)",
+        "buildingAlias": [
+            "MADERA GROVE CHILDREN CENTER"
+        ],
+        "street": "749 OLMSTED RD"
+    },
+    {
+        "id": "10-710",
+        "name": "VADEN STUDENT HEALTH CENTER",
+        "buildingAlias": null,
+        "street": "866 CAMPUS DR"
+    },
+    {
+        "id": "11-220",
+        "name": "PHI KAPPA PSI (592 MAYFIELD AVE)",
+        "buildingAlias": [
+            "592 MAYFIELD AVENUE",
+            "PHI PSI"
+        ],
+        "street": "592 MAYFIELD AVE"
+    },
+    {
+        "id": "12-200",
+        "name": "CNTR. FOR ADVAN. STUDY IN BEHAV.SCI",
+        "buildingAlias": [
+            "CASBS",
+            "CENTER FOR ADVANCED STUDY IN THE BEHAVIORAL SCIENCES"
+        ],
+        "street": "75 ALTA RD"
+    },
+    {
+        "id": "12-785",
+        "name": "JASPER RIDGE DOCENT CENTER RESTROOM",
+        "buildingAlias": [
+            "JASPER RIDGE PICNIC AREA"
+        ],
+        "street": "4001 SAND HILL RD, DOCENT CENT"
+    },
+    {
+        "id": "13-019",
+        "name": "PSYCHIATRY ACADEMIC & CLINIC BLDG",
+        "buildingAlias": [
+            "401 QUARRY ROAD",
+            "PACB"
+        ],
+        "street": "401 QUARRY RD"
+    },
+    {
+        "id": "13-040",
+        "name": "CENTER FOR ACADEMIC MEDICINE",
+        "buildingAlias": [
+            "CAM"
+        ],
+        "street": "453 QUARRY RD"
+    },
+    {
+        "id": "13-100",
+        "name": "HOOVER PAVILION-MAIN SUMC",
+        "buildingAlias": [
+            "HOOVER MAIN",
+            "HOOVER PAVILLION",
+            "PREVENTION RESEARCH CENTER",
+            "SPRC"
+        ],
+        "street": "211 QUARRY RD"
+    },
+    {
+        "id": "13-180",
+        "name": "STANFORD ARBORETUM CHILDREN'S CTR",
+        "buildingAlias": [
+            "CHILD CARE CENTER",
+            "CHILDREN CENTER",
+            "NCCC"
+        ],
+        "street": "215 QUARRY RD"
+    },
+    {
+        "id": "13-190",
+        "name": "NEUROSCIENCE HEALTH CENTER",
+        "buildingAlias": null,
+        "street": "213 QUARRY RD"
+    },
+    {
+        "id": "13-195",
+        "name": "HOOVER PAVILION GARAGE",
+        "buildingAlias": [
+            "HOOVER GARAGE",
+            "PS 9"
+        ],
+        "street": "217 QUARRY ROAD"
+    },
+    {
+        "id": "14-070",
+        "name": "CORDURA HALL (CSLI)",
+        "buildingAlias": [
+            "CENTER FOR STUDY OF LANGUAGE AND INFORMATION",
+            "CSLI",
+            "METAPHYSICS RESEARCH LAB",
+            "PTL LAB"
+        ],
+        "street": "210 PANAMA ST"
+    },
+    {
+        "id": "14-210",
+        "name": "VIA ORTEGA GARAGE",
+        "buildingAlias": [
+            "PARKING STRUCTURE 2",
+            "PS 2"
+        ],
+        "street": "285 PANAMA ST"
+    },
+    {
+        "id": "14-433T",
+        "name": "SFRCC - MODULAR 1",
+        "buildingAlias": [
+            "STOCK FARM ROAD CHILDREN'S CENTER"
+        ],
+        "street": "183 STOCK FARM RD"
+    },
+    {
+        "id": "14-434T",
+        "name": "SFRCC - MODULAR 2",
+        "buildingAlias": [
+            "STOCK FARM ROAD CHILDREN'S CENTER"
+        ],
+        "street": "183 STOCK FARM RD"
+    },
+    {
+        "id": "14-435T",
+        "name": "SFRCC - MODULAR 3",
+        "buildingAlias": [
+            "STOCK FARM ROAD CHILDREN'S CENTER"
+        ],
+        "street": "183 STOCK FARM RD"
+    },
+    {
+        "id": "14-436T",
+        "name": "SFRCC - MODULAR 4",
+        "buildingAlias": [
+            "STOCK FARM ROAD CHILDREN'S CENTER"
+        ],
+        "street": "183 STOCK FARM RD"
+    },
+    {
+        "id": "14-437T",
+        "name": "SFRCC - MODULAR 5",
+        "buildingAlias": [
+            "STOCK FARM ROAD CHILDREN'S CENTER"
+        ],
+        "street": "183 STOCK FARM RD"
+    },
+    {
+        "id": "14-438T",
+        "name": "SFRCC - MODULAR 6",
+        "buildingAlias": [
+            "STOCK FARM ROAD CHILDREN'S CENTER"
+        ],
+        "street": "183 STOCK FARM RD"
+    },
+    {
+        "id": "14-520",
+        "name": "STOCK FARM GARAGE",
+        "buildingAlias": [
+            "PS 5",
+            "S-5"
+        ],
+        "street": "360 OAK RD"
+    },
+    {
+        "id": "14-545T",
+        "name": "GOLF PRACTICE CENTER STORAGE TRL",
+        "buildingAlias": null,
+        "street": "64 FREMONT RD"
+    },
+    {
+        "id": "14-640B",
+        "name": "ESF - BUILDING B",
+        "buildingAlias": [
+            "OCCUPATIONAL HEALTH CENTER"
+        ],
+        "street": "480 OAK RD"
+    },
+    {
+        "id": "14-696",
+        "name": "NORTHWEST DATA CENTER AND COMM. HUB",
+        "buildingAlias": [
+            "NDCCH",
+            "NORTHWEST CAMPUS ECH"
+        ],
+        "street": "319 OAK RD"
+    },
+    {
+        "id": "20-100",
+        "name": "3160 PORTER DR",
+        "buildingAlias": [
+            "Benefits",
+            "WELCOME CENTER"
+        ],
+        "street": "3160 PORTER DR"
+    },
+    {
+        "id": "40-001C",
+        "name": "LINAC ACCELERATOR - SECTORS 11-20",
+        "buildingAlias": [
+            "SLAC BUILDING 001 Center"
+        ],
+        "street": "2575 SAND HILL RD"
+    },
+    {
+        "id": "40-002CT",
+        "name": "KLYSTRON GALLERY - SECTORS 11-20",
+        "buildingAlias": [
+            "SLAC BUILDING 002 Center"
+        ],
+        "street": "2575 SAND HILL RD"
+    },
+    {
+        "id": "40-005",
+        "name": "MAIN CONTROL CENTER",
+        "buildingAlias": [
+            "SLAC BUILDING 005"
+        ],
+        "street": "2575 SAND HILL RD"
+    },
+    {
+        "id": "40-050",
+        "name": "COMPUTATION CENTER",
+        "buildingAlias": [
+            "SLAC BUILDING 050"
+        ],
+        "street": "2575 SAND HILL RD"
+    },
+    {
+        "id": "40-050S",
+        "name": "COMP CENTER SUBSTATION",
+        "buildingAlias": [
+            "SLAC BUILDING 050S"
+        ],
+        "street": "2575 SAND HILL RD"
+    },
+    {
+        "id": "40-055",
+        "name": "ARRILLAGA RECREATION CENTER",
+        "buildingAlias": [
+            "SLAC BUILDING 055"
+        ],
+        "street": "2575 SAND HILL RD"
+    },
+    {
+        "id": "40-070",
+        "name": "LARGE SCALE COLLABORATION CENTER (LSCC)",
+        "buildingAlias": [
+            "SLAC BUILDING 070"
+        ],
+        "street": "2575 SAND HILL RD"
+    },
+    {
+        "id": "40-137E",
+        "name": "SSRL LAB OFFICE SHOPS EAST",
+        "buildingAlias": [
+            "SLAC BUILDING 137E"
+        ],
+        "street": "2575 SAND HILL RD"
+    },
+    {
+        "id": "40-137W",
+        "name": "SSRL LAB OFFICE SHOPS WEST",
+        "buildingAlias": [
+            "SLAC BUILDING 137W"
+        ],
+        "street": "2575 SAND HILL RD"
+    },
+    {
+        "id": "40-223",
+        "name": "ARDB OFFICES/SHOPS",
+        "buildingAlias": [
+            "SLAC BUILDING 223"
+        ],
+        "street": "2575 SAND HILL RD"
+    },
+    {
+        "id": "40-450",
+        "name": "PSA DPE SYSTEM EQUIPMENT COMPOUND",
+        "buildingAlias": [
+            "SLAC BUILDING 450"
+        ],
+        "street": "2575 SAND HILL RD"
+    },
+    {
+        "id": "40-514",
+        "name": "SPEAR SUBSTATION RF PS",
+        "buildingAlias": [
+            "SLAC BUILDING 514"
+        ],
+        "street": "2575 SAND HILL RD"
+    },
+    {
+        "id": "40-633",
+        "name": "IR 2 MINI BETA PS SHELTER",
+        "buildingAlias": [
+            "SLAC BUILDING 633"
+        ],
+        "street": "2575 SAND HILL RD"
+    },
+    {
+        "id": "40-PS0",
+        "name": "PUMP STATION 0",
+        "buildingAlias": [
+            "SLAC BUILDING PS-0"
+        ],
+        "street": "2575 SAND HILL RD"
+    },
+    {
+        "id": "40-PS1",
+        "name": "PUMP STATION 1",
+        "buildingAlias": [
+            "SLAC BUILDING PS-1"
+        ],
+        "street": "2575 SAND HILL RD"
+    },
+    {
+        "id": "40-PS11",
+        "name": "PUMP STATION 11",
+        "buildingAlias": [
+            "SLAC BUILDING PS-11"
+        ],
+        "street": "2575 SAND HILL RD"
+    },
+    {
+        "id": "40-PS2",
+        "name": "PUMP STATION 2",
+        "buildingAlias": [
+            "SLAC BUILDING PS-2"
+        ],
+        "street": "2575 SAND HILL RD"
+    },
+    {
+        "id": "40-PS3",
+        "name": "PUMP STATION 3",
+        "buildingAlias": [
+            "SLAC BUILDING PS-3"
+        ],
+        "street": "2575 SAND HILL RD"
+    },
+    {
+        "id": "40-PS4",
+        "name": "PUMP STATION 4",
+        "buildingAlias": [
+            "SLAC BUILDING PS-4"
+        ],
+        "street": "2575 SAND HILL RD"
+    },
+    {
+        "id": "40-PS5",
+        "name": "PUMP STATION 5",
+        "buildingAlias": [
+            "SLAC BUILDING PS-5"
+        ],
+        "street": "2575 SAND HILL RD"
+    },
+    {
+        "id": "40-PS6",
+        "name": "PUMP STATION 6",
+        "buildingAlias": [
+            "SLAC BUILDING PS-6"
+        ],
+        "street": "2575 SAND HILL RD"
+    },
+    {
+        "id": "40-PS9",
+        "name": "PUMP STATION 9",
+        "buildingAlias": [
+            "SLAC BUILDING PS-9"
+        ],
+        "street": "2575 SAND HILL RD"
+    },
+    {
+        "id": "70-220",
+        "name": "PINE CONE CHILDREN CENTER",
+        "buildingAlias": [
+            "SRWC"
+        ],
+        "street": "900 BARRON"
+    },
+    {
+        "id": "70-260",
+        "name": "RECREATION AND WELLNESS CENTER",
+        "buildingAlias": [
+            "SRWC"
+        ],
+        "street": "900 WARRINGTON AVE"
+    },
+    {
+        "id": "90-029R",
+        "name": "STANFORD BLOOD CENTER TRI-VALLEY",
+        "buildingAlias": null,
+        "street": "3738 FALLON RD, STE 670"
+    },
+    {
+        "id": "90-190",
+        "name": "HOPKINS MAR.STN-GARAGE/SHOPS",
+        "buildingAlias": null,
+        "street": "100-130 OCEANVIEW BLVD"
+    },
+    {
+        "id": "90-223",
+        "name": "RONALD MCDONALD HOUSE SOUTH",
+        "buildingAlias": [
+            "TAD TAUBE FAMILY CENTER"
+        ],
+        "street": "520 SAND HILL RD"
+    },
+    {
+        "id": "90-224",
+        "name": "RONALD MCDONALD HOUSE NORTH",
+        "buildingAlias": [
+            "JOHN ARRILLAGA FAMILY CENTER"
+        ],
+        "street": "510 SAND HILL RD"
+    },
+    {
+        "id": "90-272R",
+        "name": "CA CANCER ASSOCIATES SHC",
+        "buildingAlias": null,
+        "street": "7130 N MILLBROOK AVE"
+    },
+    {
+        "id": "90-278R",
+        "name": "361 TOWN CENTER WEST - RENTAL",
+        "buildingAlias": null,
+        "street": "361  TOWN CENTER WEST"
+    },
+    {
+        "id": "90-285T",
+        "name": "STANFORD SHOPPING CENTER - TRL PARKING",
+        "buildingAlias": null,
+        "street": "450 STANFORD SHOPPING CENTER"
+    },
+    {
+        "id": "90-345R",
+        "name": "3373 HILLVIEW AVE - RENTAL",
+        "buildingAlias": [
+            "STANFORD BLOOD CENTER"
+        ],
+        "street": "3373 HILLVIEW AVE"
+    },
+    {
+        "id": "90-540E",
+        "name": "STANFORD SHOPPING CENTER",
+        "buildingAlias": null,
+        "street": "180 EL CAMINO REAL"
+    },
+    {
+        "id": "90-575",
+        "name": "PASTEUR VISITOR GARAGE",
+        "buildingAlias": [
+            "PARKING STRUCTURE 4",
+            "PS 4",
+            "S-4"
+        ],
+        "street": "200 PASTEUR DR"
+    },
+    {
+        "id": "90-595R",
+        "name": "QUALCOMM HEALTH CENTER, SANTA CLARA",
+        "buildingAlias": null,
+        "street": "3165 KIFER RD"
+    },
+    {
+        "id": "90-619R",
+        "name": "2147 MOWRY AVE - RENTAL",
+        "buildingAlias": [
+            "PERINATAL DIAGNOSTIC CENTER (PDC)"
+        ],
+        "street": "2147 MOWRY AVE"
+    },
+    {
+        "id": "90-654R",
+        "name": "3700 CALIFORNIA ST, S.F.",
+        "buildingAlias": [
+            "CALIFORNIA PACIFIC MEDICAL CENTER (CPMC)"
+        ],
+        "street": "3700 CALIFORNIA ST"
+    },
+    {
+        "id": "90-656R",
+        "name": "3801 SACRAMENTO ST, SAN FRANCISCO",
+        "buildingAlias": [
+            "CALIFORNIA PACIFIC MEDICAL CENTER"
+        ],
+        "street": "3801 SACRAMENTO ST. SUITE 216"
+    },
+    {
+        "id": "90-674R",
+        "name": "SHC - YAHOO WELLNESS CENTER",
+        "buildingAlias": null,
+        "street": "700 FIRST AVE, BLDG. E"
+    },
+    {
+        "id": "90-701",
+        "name": "STANFORD WEST APTS, BLDG 32",
+        "buildingAlias": null,
+        "street": "1299 CLARK WAY"
+    },
+    {
+        "id": "90-702",
+        "name": "STANFORD WEST APTS, BLDG 30",
+        "buildingAlias": null,
+        "street": "1249 CLARK WAY"
+    },
+    {
+        "id": "90-704",
+        "name": "STANFORD WEST APTS, BLDG 29",
+        "buildingAlias": null,
+        "street": "1149 CLARK WAY"
+    },
+    {
+        "id": "90-705",
+        "name": "STANFORD WEST APTS, BLDG 31",
+        "buildingAlias": null,
+        "street": "1199 CLARK WAY"
+    },
+    {
+        "id": "90-706",
+        "name": "STANFORD WEST APTS, BLDG 35",
+        "buildingAlias": null,
+        "street": "1198 CLARK WAY"
+    },
+    {
+        "id": "90-707",
+        "name": "STANFORD WEST APTS, BLDG 34",
+        "buildingAlias": null,
+        "street": "1178 CLARK WAY"
+    },
+    {
+        "id": "90-708",
+        "name": "STANFORD WEST APTS, BLDG 33",
+        "buildingAlias": null,
+        "street": "1128 CLARK WAY"
+    },
+    {
+        "id": "90-711",
+        "name": "STANFORD WEST APTS, BLDG 23",
+        "buildingAlias": null,
+        "street": "1049 CLARK WAY"
+    },
+    {
+        "id": "90-712",
+        "name": "STANFORD WEST APTS, BLDG 26",
+        "buildingAlias": null,
+        "street": "1099 CLARK WAY"
+    },
+    {
+        "id": "90-713",
+        "name": "STANFORD WEST APTS, BLDG 27",
+        "buildingAlias": null,
+        "street": "1098 CLARK WAY"
+    },
+    {
+        "id": "90-715",
+        "name": "STANFORD WEST APTS, 1000 CLARK",
+        "buildingAlias": null,
+        "street": "1000 CLARK WAY"
+    },
+    {
+        "id": "90-718",
+        "name": "STANFORD WEST APTS, BLDG 12",
+        "buildingAlias": null,
+        "street": "949 CLARK WAY"
+    },
+    {
+        "id": "90-719",
+        "name": "STANFORD WEST APTS, BLDG 16",
+        "buildingAlias": null,
+        "street": "999 CLARK WAY"
+    },
+    {
+        "id": "90-720",
+        "name": "STANFORD WEST APTS, BLDG 17",
+        "buildingAlias": null,
+        "street": "998 CLARK WAY"
+    },
+    {
+        "id": "90-721",
+        "name": "STANFORD WEST APTS, BLDG 13",
+        "buildingAlias": null,
+        "street": "948 CLARK WAY"
+    },
+    {
+        "id": "90-729",
+        "name": "STANFORD WEST APTS, BLDG 05",
+        "buildingAlias": null,
+        "street": "849 CLARK WAY"
+    },
+    {
+        "id": "90-730",
+        "name": "STANFORD WEST APTS, BLDG 08",
+        "buildingAlias": null,
+        "street": "899 CLARK WAY"
+    },
+    {
+        "id": "90-731",
+        "name": "STANFORD WEST APTS, BLDG 09",
+        "buildingAlias": null,
+        "street": "898 CLARK WAY"
+    },
+    {
+        "id": "90-732",
+        "name": "STANFORD WEST APTS, BLDG 06",
+        "buildingAlias": null,
+        "street": "848 CLARK WAY"
+    },
+    {
+        "id": "90-736",
+        "name": "STANFORD WEST APTS, BLDG 01",
+        "buildingAlias": null,
+        "street": "749 CLARK WAY"
+    },
+    {
+        "id": "90-737",
+        "name": "STANFORD WEST APTS, BLDG 03",
+        "buildingAlias": null,
+        "street": "799 CLARK WAY"
+    },
+    {
+        "id": "90-738",
+        "name": "STANFORD WEST APTS, 700 CLARK",
+        "buildingAlias": null,
+        "street": "700 CLARK WAY"
+    },
+    {
+        "id": "90-739",
+        "name": "STANFORD WEST APTS, 670 CLARK",
+        "buildingAlias": null,
+        "street": "670 CLARK WAY"
+    },
+    {
+        "id": "90-740",
+        "name": "STANFORD WEST CHILD CARE CENTER",
+        "buildingAlias": [
+            "CCLC @ STANFORD"
+        ],
+        "street": "625 CLARK WAY"
+    },
+    {
+        "id": "90-800",
+        "name": "JILL AND JOHN FREIDENRICH CENTER",
+        "buildingAlias": [
+            "JILL AND JOHN FREIDENRICH CENTER FOR TRANSLATIONAL RESEARCH (FCTR)"
+        ],
+        "street": "800 WELCH RD"
+    },
+    {
+        "id": "90-845",
+        "name": "LEE JUNG SEN BUILDING - PEKING",
+        "buildingAlias": [
+            "STANFORD CENTER AT PEKING (SCPKU)"
+        ],
+        "street": "PEKING UNIVERSITY"
+    },
+    {
+        "id": "90-910",
+        "name": "BASS CENTER - WASHINGTON D.C.",
+        "buildingAlias": [
+            "Anne T. and Robert M. Bass Center",
+            "WASHINGTON DC"
+        ],
+        "street": "2661 CONNECTICUT AVE NW"
+    },
+    {
+        "id": "90-957",
+        "name": "WELCH ROAD APARTMENT FITNESS CENTER",
+        "buildingAlias": null,
+        "street": "1180 WELCH RD"
+    },
+    {
+        "id": "90-978",
+        "name": "900 BLAKE WILBUR, PALO ALTO",
+        "buildingAlias": null,
+        "street": "900 BLAKE WILBUR DR"
+    },
+    {
+        "id": "90-991",
+        "name": "VALLEY MEDICAL CENTER",
+        "buildingAlias": [
+            "VMC"
+        ],
+        "street": "4585 STEVENS CREEK BLVD"
+    },
+    {
+        "id": "90-S026",
+        "name": "CRT2007-86 CLARK ST, SALINAS, CA",
+        "buildingAlias": null,
+        "street": null
+    },
+    {
+        "id": "93-007R",
+        "name": "PCHA-5030 BUSINESS CNTR, FAIRFIELD",
+        "buildingAlias": null,
+        "street": "5030 BUSINESS CENTER DR #230"
+    },
+    {
+        "id": "93-067R",
+        "name": "UHA - 6377 CLARK AVE, DUBLIN",
+        "buildingAlias": null,
+        "street": "6377 CLARK AVE, STE 200"
+    }
+]
