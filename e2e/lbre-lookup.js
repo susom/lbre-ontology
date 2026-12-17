@@ -16,7 +16,7 @@ const path = require('path');
 
 const HOST_RULES = 'MAP redcap.local 127.0.0.1';
 const BASE = 'http://redcap.local';
-const V = 'redcap_v17.5.9';
+const V = process.env.REDCAP_VERSION_DIR || 'redcap_v17.6.7';
 const USER = 'e2e_lbre_admin';
 const PASS = 'E2eLbreAdmin!2026';
 const SHOTS = path.join(__dirname, 'shots');

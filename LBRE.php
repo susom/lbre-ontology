@@ -30,6 +30,7 @@ use ExternalModules\ExternalModules;
 use Exception;
 
 require_once "models/Client.php";
+require_once "models/BuildingSearch.php";
 
 class LBRE extends AbstractExternalModule implements \OntologyProvider
 {
@@ -284,11 +285,19 @@ class LBRE extends AbstractExternalModule implements \OntologyProvider
     public function searchOntology($category, $search_term, $result_limit)
     {
         $pSettings = $this->getProjectSettings();
-        $res = $this->sendQuery($category, strtolower($search_term), $_GET['clientFilter'] ?? null);
         $values = array();
+        $haystacks = array();
 
         if (strtolower($category) === 'buildings') {
-            foreach ($res['buildings'] as $k) {
+            // RSSD-29520: the API only matches the exact phrase, so "wilbur dining" found nothing for
+            // "WILBUR - DINING". BuildingSearch also queries one word and keeps rows that contain every word.
+            $shown = is_numeric($pSettings['result-count'] ?? null) ? (int) $pSettings['result-count'] : PHP_INT_MAX;
+            $rows = BuildingSearch::search(function ($term) {
+                $res = $this->sendQuery('buildings', strtolower($term), null);
+                return (is_array($res) && isset($res['buildings']) && is_array($res['buildings'])) ? $res['buildings'] : [];
+            }, (string) $search_term, $shown);
+            foreach ($rows as $k) {
+                $haystacks[\REDCap::escapeHtml($k['id'])] = BuildingSearch::haystack($k);
                 $temp = [
                     'code' => $k['id'],
                     'display' => $k['name'],
@@ -297,7 +306,8 @@ class LBRE extends AbstractExternalModule implements \OntologyProvider
                 $values[] = $temp;
             }
         } elseif (strtolower($category) === 'rooms') {
-            foreach ($res['buildings'] as $k) {
+            $res = $this->sendQuery($category, strtolower($search_term), $_GET['clientFilter'] ?? null);
+            foreach ((is_array($res) && is_array($res['buildings'] ?? null)) ? $res['buildings'] : [] as $k) {
 //                if ($k['roomStatus'] === 'INACTIVE' || $k['roomCategoryDescription'] === 'UNASSIGNABLE AREAS')
 //                    continue;
 
@@ -324,9 +334,9 @@ class LBRE extends AbstractExternalModule implements \OntologyProvider
 
 
         if ($category === 'buildings') {
-            $filtered_additional = array_filter($additional_buildings, function($item) use ($search_term) {
-                return stripos($item['code'], $search_term) !== false ||
-                    stripos($item['display'], $search_term) !== false;
+            $tokens = BuildingSearch::tokens((string) $search_term);
+            $filtered_additional = array_filter($additional_buildings, function($item) use ($tokens) {
+                return BuildingSearch::matches($item, $tokens);
             });
         } else {
             $filtered_additional = array_filter($additional_rooms, function($item) use ($search_term) {
@@ -351,6 +361,11 @@ class LBRE extends AbstractExternalModule implements \OntologyProvider
             $desc = \REDCap::escapeHtml($val['display']);
             $results[$code] = $desc;
         }
+
+        // Rank before the list is cut at the result count: the API's order is arbitrary, and "wilbur" put
+        // WILBUR - DINING 21st of 22, past the largest result count (20).
+        if ($category === 'buildings')
+            $results = BuildingSearch::rank($results, (string) $search_term, $haystacks);
 
         $result_limit = (is_numeric($result_limit) ? $result_limit : 30);
 
